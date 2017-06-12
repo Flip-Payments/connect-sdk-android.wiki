@@ -21,7 +21,7 @@ A atualização de token é feita através da classe ConnectAuth. É necessário
 
 ## Verificando se o token é válido
 
-A verificação de token é feita através da classe ConnectAuth. É necessário implementar a interface `AccountCallback `para ter acesso ao sucesso ou falha da solicitação de verificação do token.
+A verificação de token é feita através da classe ConnectAuth. É necessário implementar a interface `AccountCallback `para ter acesso ao sucesso ou falha da solicitação de verificação do token. Ao receber o retorno no `success `do `AccountCallback` você deve verificar se o `token.hasSuccess()` é `true`(token válido) ou `false `(token inválido)
 
 **Exemplo de implementação:**
 ```java
