@@ -38,7 +38,7 @@ A verificação de token é feita através da classe ConnectAuth. É necessário
 
                     @Override
                     public void error(Throwable e) {
-
+                        e.printStackTrace();
                     }
                 });
 ```
